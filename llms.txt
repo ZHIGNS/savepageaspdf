@@ -1,0 +1,22 @@
+# Save Page as PDF
+
+> A free Chrome extension that saves the current web page as a PDF in one click. No print dialog, no account. The PDF is made on the user's own computer and nothing is uploaded. Made by Zach Higgins.
+
+Install: https://chromewebstore.google.com/detail/glgmhfgdjceaemmogdhjiakdplhbemkp
+Website: https://zhigns.github.io/savepageaspdf/
+Privacy policy: https://zhigns.github.io/savepageaspdf/privacy.html
+
+## What it does
+- Saves the current page straight to the downloads folder, named after the page
+- Handles long pages, webmail and chat apps, sticky menus and cookie banners, and pictures that load as you scroll
+- Real selectable text and working links, not a screenshot
+- Paper sizes A4, US Letter, US Legal, A3, A5; landscape; margins; text size; backgrounds on or off; black and white
+- Optional header and footer, one long page with no page breaks, save only the selected text, file name options
+- Remove parts of a page before saving
+- Save all open tabs as separate PDFs or merged into one
+- Keyboard shortcut Alt+Shift+S
+
+## Facts
+- Free, every feature included
+- Makes no network requests, no tracking, no analytics, no ads
+- Chrome shows a "started debugging this browser" bar while a page saves, because the PDF is made with Chrome's debugger feature

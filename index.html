@@ -3,8 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Save Page as PDF - Chrome extension</title>
-<meta name="description" content="A Chrome extension that saves the page you're on as a PDF in one click. Nothing is uploaded.">
+<title>Save Page as PDF: free Chrome extension to save any web page as a PDF</title>
+<meta name="description" content="Free Chrome extension that saves any web page as a PDF in one click. No print dialog, no account, nothing uploaded. Handles long pages, webmail and cookie banners.">
+<link rel="canonical" href="https://zhigns.github.io/savepageaspdf/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Save Page as PDF: free Chrome extension">
+<meta property="og:description" content="Save any web page as a PDF in one click. No print dialog, no account, nothing uploaded.">
+<meta property="og:url" content="https://zhigns.github.io/savepageaspdf/">
+<meta property="og:image" content="https://zhigns.github.io/savepageaspdf/icon128.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Save Page as PDF: free Chrome extension">
+<meta name="twitter:description" content="Save any web page as a PDF in one click. No print dialog, no account, nothing uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Save Page as PDF",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Chrome",
+      "description": "A free Chrome extension that saves the current web page as a PDF in one click, with no print dialog and no account. The PDF is made on your own computer and nothing is uploaded.",
+      "url": "https://zhigns.github.io/savepageaspdf/",
+      "installUrl": "https://chromewebstore.google.com/detail/glgmhfgdjceaemmogdhjiakdplhbemkp",
+      "downloadUrl": "https://chromewebstore.google.com/detail/glgmhfgdjceaemmogdhjiakdplhbemkp",
+      "image": "https://zhigns.github.io/savepageaspdf/icon128.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+      "author": { "@type": "Person", "name": "Zach Higgins" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I save a web page as a PDF in Chrome?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Install Save Page as PDF, open the page, click the extension's button in the toolbar and choose Save this page. The PDF goes straight to your downloads folder, named after the page. You can also press Alt+Shift+S." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Save Page as PDF free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature is free. There is no account and no paid version." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it upload my pages anywhere?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Chrome makes the PDF on your own computer and the extension makes no network requests." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I save a web page as a PDF without the print dialog?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The extension saves the page straight to your downloads folder, so there is no print dialog to go through." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it save all my open tabs?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It can save every open tab as a separate PDF, or merge them into one PDF." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Chrome say the extension started debugging this browser?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Chrome shows that bar whenever an extension uses its debugger feature, which is what makes the PDF. It goes away when the save finishes." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="icon128.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -20,11 +84,9 @@
 
   <div class="hero">
     <h1>Save any web page as a PDF. One click.</h1>
-    <p class="lead">A Chrome extension. Click the button, get a PDF in your downloads, named after the page. Nothing gets uploaded anywhere.</p>
+    <p class="lead">Save Page as PDF is a free Chrome extension. Click the button and the page you are on is saved as a PDF in your downloads, named after the page. No print dialog, no account, and nothing gets uploaded anywhere.</p>
 
-    <!-- AFTER PUBLISHING: delete the "soon" line below and un-comment the real button, with the real store address in it. -->
-    <span class="button soon">Coming soon to the Chrome Web Store</span>
-    <!-- <a class="button" href="STORE_ADDRESS_GOES_HERE">Add to Chrome</a> -->
+    <a class="button" href="https://chromewebstore.google.com/detail/glgmhfgdjceaemmogdhjiakdplhbemkp">Add to Chrome</a>
 
     <p class="note">Free. No account.</p>
   </div>
@@ -78,6 +140,22 @@
     <p><a href="privacy.html">Privacy policy</a></p>
   </section>
 
+  <section id="faq">
+    <h2>Common questions</h2>
+    <h3>How do I save a web page as a PDF in Chrome?</h3>
+    <p>Install the extension, open the page, click its button in the toolbar and choose "Save this page". The PDF goes straight to your downloads folder. You can also press Alt+Shift+S.</p>
+    <h3>Is it free?</h3>
+    <p>Yes. Every feature is free. There is no account and no paid version.</p>
+    <h3>Does it upload my pages?</h3>
+    <p>No. Chrome makes the PDF on your own computer, and the extension makes no network requests.</p>
+    <h3>Can I save a page as a PDF without the print dialog?</h3>
+    <p>Yes. It saves straight to your downloads, so there is no dialog to click through.</p>
+    <h3>Can it save all my open tabs?</h3>
+    <p>Yes, as separate PDFs or merged into one.</p>
+    <h3>Why does Chrome say the extension "started debugging this browser"?</h3>
+    <p>Chrome shows that bar whenever an extension uses its debugger feature, which is what makes the PDF. It goes away when the save finishes.</p>
+  </section>
+
   <section id="contact">
     <h2>Questions?</h2>
     <p><a href="https://github.com/ZHIGNS/savepageaspdf/issues">Send a message here</a> (click "New issue"). Bug reports are welcome, and it helps if you include the address of the page that went wrong.</p>
@@ -89,6 +167,7 @@
 <footer>
   <div class="wrap">
     <a href="./">Home</a>
+    <a href="https://chromewebstore.google.com/detail/glgmhfgdjceaemmogdhjiakdplhbemkp">Chrome Web Store</a>
     <a href="privacy.html">Privacy policy</a>
     <a href="https://github.com/ZHIGNS/savepageaspdf/issues">Contact</a>
   </div>
